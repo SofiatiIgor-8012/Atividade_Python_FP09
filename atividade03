@@ -1,0 +1,7 @@
+nome = input("Digite seu nome: ")
+
+# Acessando por índice (começa em 0)
+print(f"Primeira letra: {nome[0]}")   # 0
+print(f"Última letra: {nome[-1]}")    # -1
+nome_maiusculo = nome.upper()
+print(f"Nome em maiúsculo: {nome_maiusculo}") # Nome completo maiusculo
